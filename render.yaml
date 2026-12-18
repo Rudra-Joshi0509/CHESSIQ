@@ -18,6 +18,10 @@ services:
         value: "1"
       - key: ENGINE_HASH_MB
         value: "32"
+      - key: ENGINE_TIME_PER_MOVE
+        value: "0.05"
+      - key: ENGINE_DEPTH_LIMIT
+        value: "10"
       - key: DATABASE_URL
         sync: false
       - key: CORS_ORIGINS

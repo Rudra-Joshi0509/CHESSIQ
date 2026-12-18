@@ -68,7 +68,7 @@ def run_stockfish_analysis(
             legal_count = board_before.legal_moves.count()
             is_forced = legal_count <= 1
 
-            infos = engine.analyse(board_before, limit, multipv=3)
+            infos = engine.analyse(board_before, limit, multipv=2)
             if not isinstance(infos, list):
                 infos = [infos]
 
