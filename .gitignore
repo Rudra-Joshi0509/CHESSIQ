@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Binaries (keep README in stockfish/)
+stockfish/*.exe
+stockfish/*.zip
+stockfish/stockfish/
+stockfish/stockfish-windows-*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
